@@ -2,7 +2,7 @@ const express = require('express')
    const app = express() 
    const PORT = 3000 
    const students = [ 
-    { id: 1, name: 'Juan dela Cruz', course: 'BSIT' }, 
+    { id: 1, name: 'Andrei Linus Saclao', course: 'BSIT' }, 
     { id: 2, name: 'Maria Santos', course: 'BSIT' }, 
     ] 
  
