@@ -23,8 +23,8 @@ res.json({ data: students, count: students.length })
 
     //Route 3:Post /api/students - Add a new student
 app.post('/api/students', (req, res) => {
-    const student = {id: 3, name: 'Caskia Camero', course: 'BSCE'}
-    students.push(student)
+    const student = {id: 3, name: 'Caskia Camero', course: 'BSCE'} 
+    students.push(student) // In a real application, you would typically get the student data from req.body and validate it before adding to the array
 res.json({ data: students, count: students.length, message: 'Student added successfully' })})
 // Start server 
 app.listen(PORT, () => { 
